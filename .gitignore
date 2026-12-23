@@ -1,0 +1,15 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Notebook checkpoints and OS metadata
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
